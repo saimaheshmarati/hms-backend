@@ -3,7 +3,20 @@ target/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
-
+ 
+# ========================
+# ENVIRONMENT FILES - NEVER COMMIT THESE
+# ========================
+.env
+.env.local
+.env.production
+ 
+# ========================
+# macOS
+# ========================
+.DS_Store
+__MACOSX/
+ 
 ### STS ###
 .apt_generated
 .classpath
@@ -12,13 +25,13 @@ target/
 .settings
 .springBeans
 .sts4-cache
-
+ 
 ### IntelliJ IDEA ###
 .idea
 *.iws
 *.iml
 *.ipr
-
+ 
 ### NetBeans ###
 /nbproject/private/
 /nbbuild/
@@ -28,6 +41,6 @@ target/
 build/
 !**/src/main/**/build/
 !**/src/test/**/build/
-
+ 
 ### VS Code ###
 .vscode/
